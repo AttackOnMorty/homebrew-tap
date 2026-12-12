@@ -1,6 +1,6 @@
 cask "liner-notes" do
-  version "0.1.1"
-  sha256 "16b4c7a39c5cc84ffbf76858807755332862a90014824461810f5183056bea59"
+  version "0.1.2"
+  sha256 "f63b4987b3918766ee4a7ee92d213242b82e12e27d750e8381797d93a8eb15eb"
 
   url "https://github.com/AttackOnMorty/liner-notes/releases/download/v#{version}/Liner.Notes_#{version}_universal.dmg"
   name "Liner Notes"
